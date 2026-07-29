@@ -13,9 +13,6 @@
 .cartao-verso { 
   transform: rotateY(180deg); 
 } 
-.cartao:hover .cartao-interno { 
-  transform: rotateY(180deg); 
-} 
 <section class="cartoes"> 
   <article class="cartao">...</article> 
   <article class="cartao">...</article> 
@@ -25,13 +22,15 @@ section {
   gap: 16px; 
 } 
 
+.cartao:hover .cartao-interno { transform: rotateY(180deg); } 
 
+.cabecalho-link:focus { color: #ffe8d6; } 
 
+.cabecalho-link:active { color: #ffd1a6; } 
 
+.cartao:focus-within .cartao-interno { transform: rotateY(180deg); } 
 
-
-
-
+.cabecalho-link:visited { color: #ffd1a6; } 
 
 
 
