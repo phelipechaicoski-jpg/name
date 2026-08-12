@@ -1,47 +1,49 @@
-.cartao-interno { 
-  position: relative; 
-  transition: transform 0.8s; 
-  transform-style: preserve-3d; 
-} 
-.cartao-frente, 
-.cartao-verso { 
-  position: absolute; 
-  border-radius: 12px; 
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); 
-  backface-visibility: hidden; 
-} 
-.cartao-verso { 
-  transform: rotateY(180deg); 
-} 
-<section class="cartoes"> 
-  <article class="cartao">...</article> 
-  <article class="cartao">...</article> 
-</section> 
-section { 
+.cabecalho { 
+  background-color: #7e3e1c; 
+  padding: 15px 25px; 
   display: flex; 
-  gap: 16px; 
+  justify-content: space-between; 
+  align-items: center; 
 } 
-
-.cartao:hover .cartao-interno { transform: rotateY(180deg); } 
-
-.cabecalho-link:focus { color: #ffe8d6; } 
-
-.cabecalho-link:active { color: #ffd1a6; } 
-
-.cartao:focus-within .cartao-interno { transform: rotateY(180deg); } 
-
-.cabecalho-link:visited { color: #ffd1a6; } 
-
-
-
-
-
-
-
-
-
-
-
+.cabecalho-link { 
+  color: #fff; 
+  text-decoration: none; 
+} 
+h1 { 
+  color: #fff; 
+  font-size: 24px; 
+} 
+body { 
+  display: flex; 
+  flex-direction: column; 
+  min-height: 100vh; 
+  background-color: #f5f2f2; 
+} 
+footer { 
+  background-color: #7e3e1c; 
+  padding: 15px 25px; 
+  color: #fff; 
+} 
+.cartao-interno {
+    position: relative;
+}
+.cartao-frente, .cartao-verso {
+    position: absolute;
+}
+.cartao-frente, .cartao-verso {
+    position: absolute;
+    border-radius: 12px;
+}
+.cartao-frente, .cartao-verso {
+    position: absolute;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px;
+}
+.cartao-frente, .cartao-verso {
+    position: absolute;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
 
 
 
